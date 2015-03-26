@@ -11,5 +11,5 @@ Ex.: http://hacking-haxe.atouchofcode.com/index.html#5C087
 - add quote identifier so we can use reserved keyword \`ID will result in Const(Ident ID).
  For example one can't call @:alloWrite(new) but now you can do @:allowWrite(\`new)
 
-- add c style loop for (pre;cond;post){}
+- add c style loop for (pre;cond;post){} (available in file with .ehx extension)
 Ex.: http://hacking-haxe.atouchofcode.com/#Bb118
