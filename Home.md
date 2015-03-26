@@ -1,6 +1,4 @@
-Welcome to the hacking-haxe wiki!
-
-Here some experiments i made with the original haxe compiler
+Welcome to my experiments i make with the original haxe compiler
 
 - add type _ for class field that allow a field to be created with a type that will be assigned at first assignement
 Ex.: http://hacking-haxe.atouchofcode.com/index.html#9D766
