@@ -13,3 +13,12 @@ Ex.: http://hacking-haxe.atouchofcode.com/index.html#876Ee
 
 - add c style loop for (pre;cond;post){} (available in file with .ehx extension)
 Ex.: http://hacking-haxe.atouchofcode.com/#Bb118
+
+- add some short lambda (available in file with .ehx extension):
+ - x => x+1
+ - x:String => if (x=="") then "foo" else x
+ - (x y z) => x+y+z
+ - instead of one line expression you can use a block {} but you have to add an explicit return
+ Ex.: http://hacking-haxe.atouchofcode.com/#f7599
+
+ 
