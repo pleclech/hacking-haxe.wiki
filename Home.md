@@ -21,4 +21,9 @@ Ex.: http://hacking-haxe.atouchofcode.com/#Bb118
  - instead of one line expression you can use a block {} but you have to add an explicit return
  Ex.: http://hacking-haxe.atouchofcode.com/#f7599
 
+- add binary number : 0b10011
+- add octal number : 0o1273
+- add _ as a separator of digit in decimal,hexadecimal,octal an binary
+ Ex.: http://hacking-haxe.atouchofcode.com/#513E6
+
  
