@@ -1,7 +1,7 @@
 For the moment:
- - pseudo private with @:private
- -- http://hacking-haxe.3.4.atouchofcode.com/#C54ee
 
- - object and class ala "scala"
+ * pseudo private with @:private
+   * http://hacking-haxe.3.4.atouchofcode.com/#C54ee
 
-http://hacking-haxe.3.4.atouchofcode.com/#d25ED
+ * object and class ala "scala"
+   * http://hacking-haxe.3.4.atouchofcode.com/#d25ED* 
