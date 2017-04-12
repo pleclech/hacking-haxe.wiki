@@ -8,7 +8,7 @@ For the moment:
  * number format
    * http://hacking-haxe.3.4.atouchofcode.com/#513E6
  * implicit conversion
-   * http://hacking-haxe.3.4.atouchofcode.com/#95Dd2
+   * http://hacking-haxe.3.4.atouchofcode.com/#95Dd2  
      with flag -D implicit_conversion=normal | ifAsbtract | ifAny
      or with meta @:implicitConversion(normal | ifAsbtract | ifAny)
      if mode = normal then implicit will work as in haxe
