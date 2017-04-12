@@ -11,6 +11,6 @@ For the moment:
    * http://hacking-haxe.3.4.atouchofcode.com/#95Dd2  
      with flag -D implicit_conversion=normal | ifAsbtract | ifAny  
      or with meta @:implicitConversion(normal | ifAsbtract | ifAny)  
-     if mode = normal then implicit will work as in haxe  
-     if mode = ifAbstract then implicit conversion will be resolved only if one of the two expression left or right is an Abstract  
-     if mode = ifAny the implicit conversion will be resolved if it exist an abstract that can be used to convert from or to the two types  
+     * if mode = normal then implicit will work as in haxe  
+     * if mode = ifAbstract then implicit conversion will be resolved only if one of the two expression left or right is an Abstract  
+     * if mode = ifAny the implicit conversion will be resolved if it exist an abstract that can be used to convert from or to the two types  
