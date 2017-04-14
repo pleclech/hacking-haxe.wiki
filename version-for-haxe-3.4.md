@@ -15,4 +15,4 @@ For the moment:
      * if mode = ifAbstract then implicit conversion will be resolved only if one of the two expression left or right is an Abstract  
      * if mode = ifAny the implicit conversion will be resolved if it exist an abstract that can be used to convert from or to the two types 
  * Union type
-   * http://hacking-haxe.3.4.atouchofcode.com/#EDC36
+   * http://hacking-haxe.3.4.atouchofcode.com/#1A5ca
